@@ -1,0 +1,26 @@
+[
+    {
+        "Name": "Dhruv",
+        "Age": 20,
+        "Email": "ddmail.com",
+        "Pin": 4321,
+        "AccountNo.": "1234",
+        "Balance": 0
+    },
+    {
+        "Name": "DD",
+        "Age": 25,
+        "Email": "ddkimail@gmail.com",
+        "Pin": 6699,
+        "AccountNo.": "R!C375w",
+        "Balance": 5000
+    },
+    {
+        "Name": "Dhruv Dass",
+        "Age": 21,
+        "Email": "dhruv@mail.com",
+        "Pin": "4646",
+        "AccountNo.": "I!24X4Z",
+        "Balance": 0
+    }
+]
